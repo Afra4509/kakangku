@@ -1,0 +1,40 @@
+# Core Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+openpyxl>=3.1.0
+chardet>=5.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Optional ML Libraries
+# xgboost>=2.0.0  # Uncomment if needed
+# lightgbm>=4.0.0  # Uncomment if needed
+
+# Deep Learning (Optional)
+# tensorflow>=2.13.0  # Uncomment if using Keras
+# torch>=2.0.0  # Uncomment if using PyTorch
+
+# Pipeline Management
+joblib>=1.3.0
+pyyaml>=6.0.0
+
+# GUI - PyQt6
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+
+# GUI - Streamlit (Alternative)
+streamlit>=1.28.0
+
+# Utilities
+python-dateutil>=2.8.0
+tqdm>=4.65.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Logging & Monitoring
+loguru>=0.7.0  # Optional, better logging
